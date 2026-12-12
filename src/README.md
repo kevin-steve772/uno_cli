@@ -19,38 +19,32 @@ UNO是一种流行的卡牌游戏，适合2-4人玩。 游戏的目标是成为�
 > 注意: 该exe文件是为Windows系统编译的，如果你使用的是Linux系统，请参考方式2进行编译运行。
 > Windows - 从v1.1.0开始，我们成功让游戏的exe文件不依赖编译器，不会报dll缺失的错误。
 ### 方式2 - 克隆仓库并编译
-3. 编译项目。
+1. 克隆项目。
+```bash
+git clone https://github.com/kevin-steve772/uno_cli.git
+cd ./uno_cli/
+```
 
-Windows（MinGW）：
-   ```bash
-   git clone https://github.com/kevin-steve772/uno_cli.git
-   ```
-
-Linux：
-   cd ./uno_cli/
-   ```
-3. 编译项目：
-
-> 注意：需要安装 g++ 编译器，并确保其路径已添加到系统 PATH 环境变量中。Linux 版本使用终端 ANSI 控制序列和 termios 单键输入，建议在支持 ANSI 的终端中运行。
-4. 运行游戏。
+2. 编译项目。
 
 Windows：
-   g++ -std=c++11 -static-libgcc -static-libstdc++ -o uno_game.exe uno_cli.cpp
-   ```
-> 注意: 需要安装g++编译器，并确保其路径已添加到系统PATH环境变量中。
-
+```bash
+./build.ps1
+```
 Linux：
->   ```bash
-   ./uno_game
->   ```
-4. 运行游戏：
-   ```bash
-   ./uno_game.exe
-   ```
-> Linux用户运行命令：
->   ```bash
->    ./uno_game
->   ```
+```bash
+./build.sh
+```
+> 注意: 需要安装g++编译器，并确保其路径已添加到系统PATH环境变量中。
+3. 运行游戏：
+Windows：
+```bash
+./uno_game.exe
+```
+Linux：
+```bash
+./uno_game
+```
 ## 开发计划
 - [x] 实现基本的UNO游戏逻辑。
 - [x] 集成Console UI库，提供更好的用户界面。
